@@ -1,0 +1,10 @@
+<launch>
+	<node
+	 pkg="test_topics"
+	 type="publisher.py"
+	 name="topic_publisher"
+	 output="screen"
+	/>
+	<include file="$(find test_topics)/launch/launch_subscriber.launch"/>
+	
+</launch>
