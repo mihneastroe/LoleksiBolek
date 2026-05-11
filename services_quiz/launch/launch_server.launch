@@ -1,0 +1,8 @@
+<launch>
+	<node
+	 pkg="services_quiz"
+	 type="server.py"
+	 name="move_robot"
+	 output="screen"
+	/>
+</launch>

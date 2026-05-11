@@ -1,0 +1,9 @@
+<launch>
+	<node
+	 pkg="services_quiz"
+	 type="client.py"
+	 name="LoleksiBolek"
+	 output="screen"
+	/>
+	<include file="$(find services_quiz)/launch/launch_server.launch"/>
+</launch>
