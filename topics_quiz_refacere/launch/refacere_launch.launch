@@ -1,0 +1,8 @@
+<launch>
+	<node
+	 pkg="topics_quiz_refacere"
+	 type="refacere.py"
+	 name="LoleksiBolek"
+	 output="screen"
+	/>
+</launch>
